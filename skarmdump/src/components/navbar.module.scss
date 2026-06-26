@@ -1,0 +1,122 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.navbar {
+  background-color: $color-black;
+  width: 100vw;
+  position: fixed;
+    top: 0;
+    left: 0;
+
+}
+
+.navbarTop {
+  @include flex-center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #333;
+}
+
+.navbarLogo {
+  color: $color-white;
+  font-size: 1.6rem;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+
+  span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: $color-red;
+    border-radius: 2px;
+    margin-top: -4px;
+  }
+}
+
+.navbarSearch {
+  @include flex-center;
+  flex: 1;
+  background-color: $color-white;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  gap: 0.5rem;
+
+  input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: $font-size-base;
+    background: transparent;
+  }
+}
+
+.navbarSearchClear {
+  font-size: $font-size;
+  color: $color-gray;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navbarCampaigns {
+  background-color: $color-red;
+  color: $color-white;
+  font-size: $font-size;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  border: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.navbarIcons {
+  @include flex-center;
+  gap: 1.2rem;
+  color: $color-white;
+
+  svg {
+    width: 1.4rem;
+    height: 1.4rem;
+  }
+}
+
+.navbarCartWrapper {
+  position: relative;
+}
+
+.navbarCartBadge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: $color-red;
+  color: $color-white;
+  font-size: 0.6rem;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 1px 4px;
+}
+
+.navbarMenu {
+  @include flex-center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  overflow: hidden;
+}
+
+.navbarMenuItem {
+  color: $color-white;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+
+  &:hover {
+    color: $color-red;
+  }
+}
